@@ -50,6 +50,7 @@ This directory focuses exclusively on **AI/ML APIs** including LLMs, image gener
 | [OpenAI DALL-E](https://platform.openai.com/docs/api-reference/images) | DALL-E 3 for high-quality images. | `apiKey` | Yes | Yes |
 
 **Back to Index** 👆 👆
+| [Giky Image API](https://gikyapi.com/docs/images/) | Submits text-to-image and image-to-image jobs through an asynchronous REST API with prepaid usage. | apiKey | Yes | Unknown |
 
 ## Speech & Audio 🎤
 
